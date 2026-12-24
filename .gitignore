@@ -5,6 +5,6 @@
 /.config/nvim/lazy-lock.json
 
 /.ssh/*
-!/.ssh/config
+!/.ssh/config.*
 
 .env
